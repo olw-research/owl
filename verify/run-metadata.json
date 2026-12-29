@@ -1,0 +1,14 @@
+{
+  "base_url": "https://0lw-production.up.railway.app",
+  "run_at": "2026-12-29T09:49:32.200Z",
+  "main_vault_code": "HcShV3TL",
+  "overflow_vault_code": "eo4d_R0c",
+  "offer_commitment": "aa675f26ad81abb889541a8b84de5e6cc1ac7905721feee5d1844eaca9334e40",
+  "test_terms_disclosed_after_closure": "TEST ONLY: 10 units at 5 credits, delivery Friday",
+  "salt_disclosed_after_closure": "812a2118ed82448d29fed22000f2f282",
+  "commitment_recipe": "SHA-256 hex of salt + ':' + terms",
+  "receipt_sha256": "fc722101d3fe1ebb60452019161b5617590165de8b666688324ed4df15a8be1e",
+  "checks_passed": 23,
+  "checks_total": 23,
+  "scope": "Two API sessions in one Node process. Not two vendors, not authenticated identity, not mandate, not an independent security audit."
+}

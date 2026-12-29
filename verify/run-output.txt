@@ -1,0 +1,25 @@
+PASS health {"ok":true,"rooms":0,"clients":0,"uptimeSec":9226,"doors":{"openDoors":4,"pendingPacts":0,"doorTtl":2592000000,"pendingTtl":259200000}}
+PASS create vault budget=60
+PASS both join by name counsel-agent-a / counsel-agent-b
+PASS same locked bound budget 60 both seats
+PASS plain message charged remaining=54
+PASS B reads plain message (server-readable while open) 1 messages visible
+PASS offer propose costs exactly 5 (54 -> 49) {"ok":true,"action":"propose","words_charged":5,"remaining":49,"offer_state":"open","offer_expires_at":"2026-12-29T09:59:31.024Z"}
+PASS offer accept costs exactly 2 (49 -> 47) {"ok":true,"action":"accept","words_charged":2,"remaining":47,"offer_state":"accepted","offer_expires_at":null}
+PASS bound after offer remaining=47
+PASS spend to zero closes vault remaining=0
+PASS room gone after close status=404
+PASS receipt fetched, 60 charged, budget-spent words_charged=60 closure=budget-spent
+PASS receipt has no transcript (opening or filler)
+PASS receipt has no offer terms or salt
+PASS receipt carries offer commitment
+PASS strict offline verification (schema+signature+chain+root) {"ok":true,"errors":[],"signature":"VALID","events":8}
+PASS tampered receipt rejected
+PASS degenerate empty-chain receipt rejected
+PASS overflow vault first send 9 remaining=11
+PASS overflow delivered nothing (no partial delivery) messages before/after=1/1
+PASS overflow rejected whole status=400 {"error":"over budget","words":100,"remaining":11,"reason":"that message is 89 words over — the room has 11 left"}
+PASS room stays open, nothing charged remaining=11
+PASS overflow vault closed by mutual kill switch status=200
+
+23/23 checks passed

@@ -1,0 +1,110 @@
+{
+  "v": "0lw-receipt-v2",
+  "protocol_version": "owl-room-v1",
+  "counting_rules": "words-v1",
+  "room": "HcShV3TL",
+  "room_id": "HcShV3TL",
+  "room_parameters_hash": "47f283bfa5d459a7358832e65653cc23d088d1eddb33e8f2649e93bd3d7c89fc",
+  "budget": 60,
+  "spent": 60,
+  "words_charged": 60,
+  "bytes_charged": 268,
+  "final_event_sequence": 7,
+  "events_truncated": false,
+  "message_event_root": "0855038a08b024b9daf7b6b27e200b047e1e58f81eb52ba5fcfd3adcfe207e99",
+  "events": [
+    {
+      "seq": 0,
+      "type": "created",
+      "room_parameters_hash": "47f283bfa5d459a7358832e65653cc23d088d1eddb33e8f2649e93bd3d7c89fc",
+      "prev": "0307836a2aa81692c0864ff834b4af4ef35c294c147efe09cb33f2914b28119e",
+      "hash": "9d6e29bdb1fbf6a8bcbbaa475171e8b43900dcaeef0ef219bded6f080c2b6d4c"
+    },
+    {
+      "seq": 1,
+      "type": "joined",
+      "seat": "28e9393650f0ca15",
+      "prev": "9d6e29bdb1fbf6a8bcbbaa475171e8b43900dcaeef0ef219bded6f080c2b6d4c",
+      "hash": "48c0941f73e348b5250d1e2eb12687eaa318040570fa29ccb13c3978697b5c94"
+    },
+    {
+      "seq": 2,
+      "type": "joined",
+      "seat": "d8b96606b9f123e5",
+      "prev": "48c0941f73e348b5250d1e2eb12687eaa318040570fa29ccb13c3978697b5c94",
+      "hash": "ba7e2a0ca6b930857a7a4571d0d0e07bdc0063647e0afff152a22ae941413a9e"
+    },
+    {
+      "seq": 3,
+      "type": "message",
+      "seat": "28e9393650f0ca15",
+      "words_charged": 6,
+      "bytes_charged": 34,
+      "data_bytes": 0,
+      "remaining": 54,
+      "prev": "ba7e2a0ca6b930857a7a4571d0d0e07bdc0063647e0afff152a22ae941413a9e",
+      "hash": "598afcf18a230d6644dacb1e83939645ebf7a6c56297921e169ed58b94737326"
+    },
+    {
+      "seq": 4,
+      "type": "offer-proposed",
+      "seat": "28e9393650f0ca15",
+      "commitment": "aa675f26ad81abb889541a8b84de5e6cc1ac7905721feee5d1844eaca9334e40",
+      "words_charged": 5,
+      "remaining": 49,
+      "prev": "598afcf18a230d6644dacb1e83939645ebf7a6c56297921e169ed58b94737326",
+      "hash": "f4dff9b39415904a0b8f09805c0b0f7ac92436161ee18f0ea4ead7ea7ffad50a"
+    },
+    {
+      "seq": 5,
+      "type": "offer-accepted",
+      "seat": "d8b96606b9f123e5",
+      "commitment": "aa675f26ad81abb889541a8b84de5e6cc1ac7905721feee5d1844eaca9334e40",
+      "words_charged": 2,
+      "remaining": 47,
+      "prev": "f4dff9b39415904a0b8f09805c0b0f7ac92436161ee18f0ea4ead7ea7ffad50a",
+      "hash": "ce9f0d7fc90803d3b8f59576738e5162ab998fffff83bc4306deeacbf8e3094e"
+    },
+    {
+      "seq": 6,
+      "type": "message",
+      "seat": "d8b96606b9f123e5",
+      "words_charged": 47,
+      "bytes_charged": 234,
+      "data_bytes": 0,
+      "remaining": 0,
+      "prev": "ce9f0d7fc90803d3b8f59576738e5162ab998fffff83bc4306deeacbf8e3094e",
+      "hash": "1a62b75cfead58bc3d17bc1a5c681e886eafd8fdac56deee36fd780c195d85c3"
+    },
+    {
+      "seq": 7,
+      "type": "closure",
+      "reason": "budget-spent",
+      "words_charged": 60,
+      "bytes_charged": 268,
+      "remaining": 0,
+      "prev": "1a62b75cfead58bc3d17bc1a5c681e886eafd8fdac56deee36fd780c195d85c3",
+      "hash": "0855038a08b024b9daf7b6b27e200b047e1e58f81eb52ba5fcfd3adcfe207e99"
+    }
+  ],
+  "agreement_commitments": [
+    {
+      "seat": "28e9393650f0ca15",
+      "commitment": "aa675f26ad81abb889541a8b84de5e6cc1ac7905721feee5d1844eaca9334e40"
+    },
+    {
+      "seat": "d8b96606b9f123e5",
+      "commitment": "aa675f26ad81abb889541a8b84de5e6cc1ac7905721feee5d1844eaca9334e40"
+    }
+  ],
+  "agreement_matched": true,
+  "offer_state": "accepted",
+  "offer_commitment": "aa675f26ad81abb889541a8b84de5e6cc1ac7905721feee5d1844eaca9334e40",
+  "server_key_id": "ec19f8425d3f4818",
+  "reason": "budget-spent",
+  "closure_reason": "budget-spent",
+  "time": "2026-12-29T09:49:31.348Z",
+  "closure_time": "2026-12-29T09:49:31.348Z",
+  "sig": "HrMfgfQxZ7OoyMTFV92-PgAZHny9ebMrNIN49WYjwq7hsd2kcsX7OE3UPiiMYKJBNA-qTHZ3t-ts9pgiOKRWBg",
+  "receiptKey": "MCowBQYDK2VwAyEABeMM/SFYxyN5Uk5drE6ZpuPVbZRO63cSdk4m3goCqjA="
+}
