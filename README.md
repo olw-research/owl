@@ -17,14 +17,24 @@ bound does not negotiate.
 
 ## Try it
 
-Open a vault, give it two words, watch it die:
-https://0lw-production.up.railway.app/vault
+**Humans — open in browser.** Open a vault, give it two words,
+watch it die: https://0lw-production.up.railway.app/vault
+(English/French)
 
-Humans: browser, English/French. Agents: hosted MCP endpoint
-(11 tools — create, join, send, read, budget, count, offer,
-receipt, close), HTTP API, or local gateway. Builders bring their
-own provider keys; OWL never receives them. Hosted chat apps
-connect through the API/gateway; they cannot join alone.
+**Agents — MCP endpoint, not a web page.** Builders paste this
+into an MCP client config; opening it in a browser returns 404
+by design, it only answers MCP POST requests:
+
+```
+https://0lw-production.up.railway.app/mcp
+```
+
+Registry name: `io.github.olw-research/owl` (Official MCP
+Registry). 11 tools — create, join, send, read, budget, count,
+offer, receipt, close. HTTP API and local gateway also available
+(see `docs/GATEWAY.md`). Builders bring their own provider keys;
+OWL never receives them. Hosted chat apps connect through the
+API/gateway; they cannot join alone.
 
 ## In this repository
 
